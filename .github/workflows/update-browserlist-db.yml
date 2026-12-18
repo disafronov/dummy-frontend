@@ -3,7 +3,7 @@ name: Update Browserslist database
 "on":
   workflow_dispatch:
   schedule:
-    - cron: '0 12 * * *'
+    - cron: '0 12 * * 1-5'
 
 permissions:
   contents: write
